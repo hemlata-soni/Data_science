@@ -4,4 +4,5 @@ def add(a,b):
 #number reverse
 
 
-
+def divide(a,b):
+    return a//b
